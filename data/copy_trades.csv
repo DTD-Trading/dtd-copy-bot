@@ -1,0 +1,2 @@
+opened_utc,closed_utc,wallet,coin,side,qty,entry,exit,pnl_usd_net,hours_held,reason
+2026-12-15 19:05,2026-12-16 19:16,0xc2c0..727e,BTC,SHORT,0.008256,45419.86995,43606.57805,14.6403,24.18,wallet closed

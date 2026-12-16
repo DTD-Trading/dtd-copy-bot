@@ -1,7 +1,7 @@
 {
- "realized": 0.0,
- "fees": 1.1960272032184474,
- "peak": 1033.6864738758345,
+ "realized": 14.97107902881614,
+ "fees": 1.35804021765548,
+ "peak": 1061.8520766401728,
  "halted": false,
  "halt_reason": "",
  "wallets": [
@@ -16,14 +16,6 @@
  ],
  "wallets_at": 1797361536,
  "positions": {
-  "0xc2c060e3309461ec7c4291b1aac6c89aa228727e|BTC": {
-   "wallet": "0xc2c060e3309461ec7c4291b1aac6c89aa228727e",
-   "coin": "BTC",
-   "dir": -1,
-   "qty": 0.00825629840888613,
-   "entry": 45419.86995,
-   "opened": 1797361536
-  },
   "0x83b00972aafcc3d06d45b1b823079f9a414da46e|ONDO": {
    "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
    "coin": "ONDO",
@@ -89,6 +81,6 @@
    "opened": 1797361536
   }
  },
- "last_save": 1797411355,
+ "last_save": 1797448594,
  "started": 1797361536
 }
