@@ -1,7 +1,7 @@
 {
  "realized": 0.0,
- "fees": 1.132940087064367,
- "peak": 1000.0,
+ "fees": 1.1960272032184474,
+ "peak": 1033.6864738758345,
  "halted": false,
  "halt_reason": "",
  "wallets": [
@@ -28,24 +28,24 @@
    "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
    "coin": "ONDO",
    "dir": -1,
-   "qty": 686.144949024118,
-   "entry": 0.2029440985,
+   "qty": 909.8238991498009,
+   "entry": 0.201813534118708,
    "opened": 1797361536
   },
   "0x83b00972aafcc3d06d45b1b823079f9a414da46e|EIGEN": {
    "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
    "coin": "EIGEN",
    "dir": -1,
-   "qty": 2329.7787112145406,
-   "entry": 0.06358092,
+   "qty": 3092.4399478024347,
+   "entry": 0.06363022944180557,
    "opened": 1797361536
   },
   "0x83b00972aafcc3d06d45b1b823079f9a414da46e|VIRTUAL": {
    "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
    "coin": "VIRTUAL",
    "dir": -1,
-   "qty": 584.742721948703,
-   "entry": 0.25062479,
+   "qty": 774.9763004347114,
+   "entry": 0.2499892129423377,
    "opened": 1797361536
   },
   "0x83b00972aafcc3d06d45b1b823079f9a414da46e|MON": {
@@ -89,6 +89,6 @@
    "opened": 1797361536
   }
  },
- "last_save": 1797369141,
+ "last_save": 1797411355,
  "started": 1797361536
 }
