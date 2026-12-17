@@ -1,9 +1,9 @@
 {
- "realized": 11.91219032826461,
- "fees": 1.6870018571947025,
+ "realized": -68.01606539354351,
+ "fees": 2.9158035104709015,
  "peak": 1061.8520766401728,
- "halted": false,
- "halt_reason": "",
+ "halted": true,
+ "halt_reason": "10% drawdown kill switch at 2026-12-17 18:59 UTC",
  "wallets": [
   "0xc2c060e3309461ec7c4291b1aac6c89aa228727e",
   "0xb4eac34db4f9d1270d078495d367cb2e587cf6e8",
@@ -15,80 +15,7 @@
   "0x8ec2a3d1fa0c085bb1b9752d6b1398f4752bd981"
  ],
  "wallets_at": 1797361536,
- "positions": {
-  "0x83b00972aafcc3d06d45b1b823079f9a414da46e|ONDO": {
-   "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
-   "coin": "ONDO",
-   "dir": -1,
-   "qty": 909.8238991498009,
-   "entry": 0.201813534118708,
-   "opened": 1797361536
-  },
-  "0x83b00972aafcc3d06d45b1b823079f9a414da46e|VIRTUAL": {
-   "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
-   "coin": "VIRTUAL",
-   "dir": -1,
-   "qty": 774.9763004347114,
-   "entry": 0.2499892129423377,
-   "opened": 1797361536
-  },
-  "0x83b00972aafcc3d06d45b1b823079f9a414da46e|MON": {
-   "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
-   "coin": "MON",
-   "dir": -1,
-   "qty": 29523.07354871739,
-   "entry": 0.0073897824,
-   "opened": 1797361536
-  },
-  "0x535694f279284faee42c7764dc2eee958d255a14|BTC": {
-   "wallet": "0x535694f279284faee42c7764dc2eee958d255a14",
-   "coin": "BTC",
-   "dir": -1,
-   "qty": 0.00825629840888613,
-   "entry": 45419.86995,
-   "opened": 1797361536
-  },
-  "0x3bbbe689a7d37b4daab04d8a3351f0a0a4b20bce|BTC": {
-   "wallet": "0x3bbbe689a7d37b4daab04d8a3351f0a0a4b20bce",
-   "coin": "BTC",
-   "dir": -1,
-   "qty": 0.00825629840888613,
-   "entry": 45419.86995,
-   "opened": 1797361536
-  },
-  "0x3bbbe689a7d37b4daab04d8a3351f0a0a4b20bce|HYPE": {
-   "wallet": "0x3bbbe689a7d37b4daab04d8a3351f0a0a4b20bce",
-   "coin": "HYPE",
-   "dir": 1,
-   "qty": 5.711147724013046,
-   "entry": 64.00569595,
-   "opened": 1797361536
-  },
-  "0x8ec2a3d1fa0c085bb1b9752d6b1398f4752bd981|SOL": {
-   "wallet": "0x8ec2a3d1fa0c085bb1b9752d6b1398f4752bd981",
-   "coin": "SOL",
-   "dir": -1,
-   "qty": 6.699215690394921,
-   "entry": 55.97670195,
-   "opened": 1797361536
-  },
-  "0x83b00972aafcc3d06d45b1b823079f9a414da46e|ZRO": {
-   "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
-   "coin": "ZRO",
-   "dir": -1,
-   "qty": 236.65957287901364,
-   "entry": 0.649894973,
-   "opened": 1797469149
-  },
-  "0xc2c060e3309461ec7c4291b1aac6c89aa228727e|BTC": {
-   "wallet": "0xc2c060e3309461ec7c4291b1aac6c89aa228727e",
-   "coin": "BTC",
-   "dir": 1,
-   "qty": 0.008365813262886091,
-   "entry": 45111.02925,
-   "opened": 1797490799
-  }
- },
- "last_save": 1797516446,
+ "positions": {},
+ "last_save": 1797533972,
  "started": 1797361536
 }
