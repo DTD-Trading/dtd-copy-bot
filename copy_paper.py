@@ -111,6 +111,10 @@ def wallet_targets(addr):
         if szi == 0 or ratio < DUST:
             continue
         out[p["coin"]] = (1 if szi > 0 else -1, min(ratio, MAX_LEV_PER_WALLET))
+    tot = sum(r for _, r in out.values())
+    if tot > MAX_LEV_PER_WALLET:                       # cap the wallet's TOTAL, not just each position
+        k = MAX_LEV_PER_WALLET / tot
+        out = {c: (d, r * k) for c, (d, r) in out.items()}
     return out
 
 
