@@ -1,190 +1,142 @@
 {
- "realized": -65.65882798688837,
- "fees": 6.116849535654096,
+ "realized": -40.18455780053751,
+ "fees": 8.222893711870261,
  "peak": 1012.8449914734236,
  "halted": false,
  "halt_reason": "",
  "wallets": [
-  "0x2a304155f0c751217f2bedc1769be8398151eca4",
-  "0xc2c060e3309461ec7c4291b1aac6c89aa228727e",
-  "0x5099c7fba238d1cdf2c02693a079c5d2059b6479",
-  "0x3bbbe689a7d37b4daab04d8a3351f0a0a4b20bce",
-  "0x77eefc803d47531612c583f7ba87cbaa35479eb9",
-  "0x1a8d69c8ea7094f71526ad0b06d85d45648fc154",
-  "0x0133e81fc20f8344707956517e7b629bf5a21ab0",
-  "0xa45118be7a5154c0bf6d3765a8b435ba8515bef9"
+  "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
+  "0xb4bfb5f79bf6109ef70edb4c8c1b7c809155629b",
+  "0xe9c2df5b14c7f476e8a5895d5b0c6b015e87bf2e",
+  "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b",
+  "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c",
+  "0xa189fea7d8be09e7a644d0e5ca19c548524894d7",
+  "0x3fa8ed10f4aa3ac5b2c43d8bd59d8830f88d974c",
+  "0x8144ee7760209c67a50eb26a7ac01c4d6f06e68c"
  ],
- "wallets_at": 1797625941,
+ "wallets_at": 1798232650,
  "positions": {
-  "0x5099c7fba238d1cdf2c02693a079c5d2059b6479|BTC": {
-   "wallet": "0x5099c7fba238d1cdf2c02693a079c5d2059b6479",
-   "coin": "BTC",
-   "dir": 1,
-   "qty": 0.00819102380443643,
-   "entry": 45670.48202891967,
-   "opened": 1797625941
-  },
-  "0x3bbbe689a7d37b4daab04d8a3351f0a0a4b20bce|BTC": {
-   "wallet": "0x3bbbe689a7d37b4daab04d8a3351f0a0a4b20bce",
-   "coin": "BTC",
+  "0x83b00972aafcc3d06d45b1b823079f9a414da46e|ZRO": {
+   "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
+   "coin": "ZRO",
    "dir": -1,
-   "qty": 0.004314226865582064,
-   "entry": 45650.800650000005,
-   "opened": 1797625941
+   "qty": 85.88989267362774,
+   "entry": 0.6243226470000001,
+   "opened": 1798232650
   },
-  "0x3bbbe689a7d37b4daab04d8a3351f0a0a4b20bce|HYPE": {
-   "wallet": "0x3bbbe689a7d37b4daab04d8a3351f0a0a4b20bce",
+  "0x83b00972aafcc3d06d45b1b823079f9a414da46e|ONDO": {
+   "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
+   "coin": "ONDO",
+   "dir": -1,
+   "qty": 330.2950837525673,
+   "entry": 0.1579675955,
+   "opened": 1798232650
+  },
+  "0x83b00972aafcc3d06d45b1b823079f9a414da46e|HYPE": {
+   "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
    "coin": "HYPE",
    "dir": 1,
-   "qty": 2.7038912014744376,
-   "entry": 65.58416935,
-   "opened": 1797625941
+   "qty": 2.0765869440365123,
+   "entry": 69.60937655,
+   "opened": 1798232650
   },
-  "0x0133e81fc20f8344707956517e7b629bf5a21ab0|COMP": {
-   "wallet": "0x0133e81fc20f8344707956517e7b629bf5a21ab0",
-   "coin": "COMP",
+  "0x83b00972aafcc3d06d45b1b823079f9a414da46e|KAITO": {
+   "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
+   "coin": "KAITO",
    "dir": -1,
-   "qty": 3.767400105646253,
-   "entry": 10.097346452766912,
-   "opened": 1797625941
+   "qty": 327.5074668569578,
+   "entry": 0.11208636400000001,
+   "opened": 1798232650
   },
-  "0x0133e81fc20f8344707956517e7b629bf5a21ab0|NEAR": {
-   "wallet": "0x0133e81fc20f8344707956517e7b629bf5a21ab0",
-   "coin": "NEAR",
-   "dir": -1,
-   "qty": 11.798044193013443,
-   "entry": 2.383890374306391,
-   "opened": 1797625941
-  },
-  "0x0133e81fc20f8344707956517e7b629bf5a21ab0|PAXG": {
-   "wallet": "0x0133e81fc20f8344707956517e7b629bf5a21ab0",
-   "coin": "PAXG",
-   "dir": -1,
-   "qty": 0.00727186871803593,
-   "entry": 3633.450939701516,
-   "opened": 1797625941
-  },
-  "0x0133e81fc20f8344707956517e7b629bf5a21ab0|ZEC": {
-   "wallet": "0x0133e81fc20f8344707956517e7b629bf5a21ab0",
+  "0x83b00972aafcc3d06d45b1b823079f9a414da46e|ZEC": {
+   "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
    "coin": "ZEC",
-   "dir": -1,
-   "qty": 0.07978083382693069,
-   "entry": 676.7679911506817,
-   "opened": 1797733444
+   "dir": 1,
+   "qty": 0.08808952818685072,
+   "entry": 804.4862734999999,
+   "opened": 1798232650
   },
-  "0x0133e81fc20f8344707956517e7b629bf5a21ab0|INJ": {
-   "wallet": "0x0133e81fc20f8344707956517e7b629bf5a21ab0",
-   "coin": "INJ",
-   "dir": -1,
-   "qty": 3.5764174428359286,
-   "entry": 5.074277260000001,
-   "opened": 1797912848
+  "0xb4bfb5f79bf6109ef70edb4c8c1b7c809155629b|ZEC": {
+   "wallet": "0xb4bfb5f79bf6109ef70edb4c8c1b7c809155629b",
+   "coin": "ZEC",
+   "dir": 1,
+   "qty": 0.4449109910946422,
+   "entry": 804.4862734999999,
+   "opened": 1798232650
   },
-  "0x0133e81fc20f8344707956517e7b629bf5a21ab0|SKY": {
-   "wallet": "0x0133e81fc20f8344707956517e7b629bf5a21ab0",
-   "coin": "SKY",
-   "dir": -1,
-   "qty": 166.13607758211012,
-   "entry": 0.0434299671,
-   "opened": 1797912848
+  "0xe9c2df5b14c7f476e8a5895d5b0c6b015e87bf2e|BTC": {
+   "wallet": "0xe9c2df5b14c7f476e8a5895d5b0c6b015e87bf2e",
+   "coin": "BTC",
+   "dir": 1,
+   "qty": 0.0072456881353672896,
+   "entry": 49398.31505,
+   "opened": 1798232650
   },
-  "0x0133e81fc20f8344707956517e7b629bf5a21ab0|ICP": {
-   "wallet": "0x0133e81fc20f8344707956517e7b629bf5a21ab0",
-   "coin": "ICP",
-   "dir": -1,
-   "qty": 6.568237896207848,
-   "entry": 1.449115135,
-   "opened": 1797912848
-  },
-  "0x1a8d69c8ea7094f71526ad0b06d85d45648fc154|ETH": {
-   "wallet": "0x1a8d69c8ea7094f71526ad0b06d85d45648fc154",
-   "coin": "ETH",
-   "dir": -1,
-   "qty": 0.2331113530832084,
-   "entry": 1554.683455,
-   "opened": 1797981960
-  },
-  "0x0133e81fc20f8344707956517e7b629bf5a21ab0|BTC": {
-   "wallet": "0x0133e81fc20f8344707956517e7b629bf5a21ab0",
+  "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b|BTC": {
+   "wallet": "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b",
    "coin": "BTC",
    "dir": -1,
-   "qty": 0.0023438422696622236,
-   "entry": 47125.35815,
-   "opened": 1798080086
+   "qty": 0.003627928512564014,
+   "entry": 49368.68495,
+   "opened": 1798232650
   },
-  "0x0133e81fc20f8344707956517e7b629bf5a21ab0|ATOM": {
-   "wallet": "0x0133e81fc20f8344707956517e7b629bf5a21ab0",
-   "coin": "ATOM",
-   "dir": -1,
-   "qty": 19.701352394869538,
-   "entry": 0.94391674,
-   "opened": 1798080086
-  },
-  "0x0133e81fc20f8344707956517e7b629bf5a21ab0|SNX": {
-   "wallet": "0x0133e81fc20f8344707956517e7b629bf5a21ab0",
-   "coin": "SNX",
-   "dir": -1,
-   "qty": 130.67526603284637,
-   "entry": 0.112836139,
-   "opened": 1798080086
-  },
-  "0x0133e81fc20f8344707956517e7b629bf5a21ab0|FET": {
-   "wallet": "0x0133e81fc20f8344707956517e7b629bf5a21ab0",
-   "coin": "FET",
-   "dir": -1,
-   "qty": 116.5691163997126,
-   "entry": 0.0802789091,
-   "opened": 1798080086
-  },
-  "0x2a304155f0c751217f2bedc1769be8398151eca4|WLD": {
-   "wallet": "0x2a304155f0c751217f2bedc1769be8398151eca4",
-   "coin": "WLD",
+  "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b|ENA": {
+   "wallet": "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b",
+   "coin": "ENA",
    "dir": 1,
-   "qty": 268.294232881558,
-   "entry": 0.262468717,
-   "opened": 1798104264
+   "qty": 48.38481079046959,
+   "entry": 0.12741321249999998,
+   "opened": 1798232650
   },
-  "0x2a304155f0c751217f2bedc1769be8398151eca4|HYPE": {
-   "wallet": "0x2a304155f0c751217f2bedc1769be8398151eca4",
+  "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b|ZEC": {
+   "wallet": "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b",
+   "coin": "ZEC",
+   "dir": -1,
+   "qty": 0.2147426132955952,
+   "entry": 804.0037265000001,
+   "opened": 1798232650
+  },
+  "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c|ENA": {
+   "wallet": "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c",
+   "coin": "ENA",
+   "dir": 1,
+   "qty": 685.3449444248046,
+   "entry": 0.12741321249999998,
+   "opened": 1798232650
+  },
+  "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c|HYPE": {
+   "wallet": "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c",
    "coin": "HYPE",
    "dir": 1,
-   "qty": 1.6812006150574015,
-   "entry": 69.63980431073459,
-   "opened": 1798104264
+   "qty": 1.9953553671754647,
+   "entry": 69.60937655,
+   "opened": 1798232650
   },
-  "0x2a304155f0c751217f2bedc1769be8398151eca4|ZEC": {
-   "wallet": "0x2a304155f0c751217f2bedc1769be8398151eca4",
-   "coin": "ZEC",
-   "dir": 1,
-   "qty": 0.09527587436818277,
-   "entry": 727.2381059999999,
-   "opened": 1798104264
-  },
-  "0x77eefc803d47531612c583f7ba87cbaa35479eb9|STRK": {
-   "wallet": "0x77eefc803d47531612c583f7ba87cbaa35479eb9",
-   "coin": "STRK",
-   "dir": -1,
-   "qty": 5503.556139689731,
-   "entry": 0.064490647,
-   "opened": 1798148104
-  },
-  "0x2a304155f0c751217f2bedc1769be8398151eca4|PUMP": {
-   "wallet": "0x2a304155f0c751217f2bedc1769be8398151eca4",
+  "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c|PUMP": {
+   "wallet": "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c",
    "coin": "PUMP",
    "dir": 1,
-   "qty": 27301.73432676435,
-   "entry": 0.0031869558,
-   "opened": 1798163393
+   "qty": 33883.831237942526,
+   "entry": 0.0031199356999999997,
+   "opened": 1798232650
   },
-  "0xc2c060e3309461ec7c4291b1aac6c89aa228727e|BTC": {
-   "wallet": "0xc2c060e3309461ec7c4291b1aac6c89aa228727e",
-   "coin": "BTC",
-   "dir": -1,
-   "qty": 0.007054005867229771,
-   "entry": 49744.57215,
-   "opened": 1798187336
+  "0xa189fea7d8be09e7a644d0e5ca19c548524894d7|ETH": {
+   "wallet": "0xa189fea7d8be09e7a644d0e5ca19c548524894d7",
+   "coin": "ETH",
+   "dir": 1,
+   "qty": 0.21800939628206562,
+   "entry": 1574.122095,
+   "opened": 1798232650
+  },
+  "0xa189fea7d8be09e7a644d0e5ca19c548524894d7|HYPE": {
+   "wallet": "0xa189fea7d8be09e7a644d0e5ca19c548524894d7",
+   "coin": "HYPE",
+   "dir": 1,
+   "qty": 0.21191653180680545,
+   "entry": 69.60937655,
+   "opened": 1798232650
   }
  },
- "last_save": 1798214121,
+ "last_save": 1798232650,
  "started": 1797625941
 }
