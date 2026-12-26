@@ -1,6 +1,6 @@
 {
- "realized": -40.18455780053751,
- "fees": 8.222893711870261,
+ "realized": -44.20134193363253,
+ "fees": 8.542521787407972,
  "peak": 1012.8449914734236,
  "halted": false,
  "halt_reason": "",
@@ -72,28 +72,12 @@
    "entry": 49398.31505,
    "opened": 1798232650
   },
-  "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b|BTC": {
-   "wallet": "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b",
-   "coin": "BTC",
-   "dir": -1,
-   "qty": 0.003627928512564014,
-   "entry": 49368.68495,
-   "opened": 1798232650
-  },
   "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b|ENA": {
    "wallet": "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b",
    "coin": "ENA",
    "dir": 1,
-   "qty": 48.38481079046959,
-   "entry": 0.12741321249999998,
-   "opened": 1798232650
-  },
-  "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b|ZEC": {
-   "wallet": "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b",
-   "coin": "ZEC",
-   "dir": -1,
-   "qty": 0.2147426132955952,
-   "entry": 804.0037265000001,
+   "qty": 147.39614723221322,
+   "entry": 0.12989938228326156,
    "opened": 1798232650
   },
   "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c|ENA": {
@@ -135,8 +119,16 @@
    "qty": 0.21191653180680545,
    "entry": 69.60937655,
    "opened": 1798232650
+  },
+  "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b|MORPHO": {
+   "wallet": "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b",
+   "coin": "MORPHO",
+   "dir": 1,
+   "qty": 215.7972857737531,
+   "entry": 1.5826246449999999,
+   "opened": 1798247333
   }
  },
- "last_save": 1798232650,
+ "last_save": 1798247333,
  "started": 1797625941
 }
