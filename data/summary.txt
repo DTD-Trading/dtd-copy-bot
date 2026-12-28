@@ -1,6 +1,7 @@
 DTD copy-trader - PAPER ONLY (no real money). Not financial advice.
-Started: 2026-12-18 20:32 UTC | updated: 2026-12-28 03:05 UTC
-Equity: 914.80 USD on a 1000 USD paper account (-8.5%)
-Closed trades: 135 | win rate 38% | average hold 37.5 h | net on closed trades -63.16 USD (after fees and slippage)
-Worst fall from peak: 9.7% | return / worst fall: -0.88
-Open positions: 15 | wallets followed: 8
+Started: 2026-12-18 20:32 UTC | updated: 2026-12-28 11:21 UTC
+Equity: 895.14 USD on a 1000 USD paper account (-10.5%)
+Closed trades: 151 | win rate 36% | average hold 39.3 h | net on closed trades -104.86 USD (after fees and slippage)
+Worst fall from peak: 11.6% | return / worst fall: -0.90
+Open positions: 0 | wallets followed: 8
+HALTED: 10% drawdown kill switch at 2026-12-28 11:21 UTC

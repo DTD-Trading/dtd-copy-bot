@@ -1,9 +1,9 @@
 {
- "realized": -54.682940354210075,
- "fees": 9.435764929105693,
+ "realized": -94.14543078716515,
+ "fees": 10.709838383009926,
  "peak": 1012.8449914734236,
- "halted": false,
- "halt_reason": "",
+ "halted": true,
+ "halt_reason": "10% drawdown kill switch at 2026-12-28 11:21 UTC",
  "wallets": [
   "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
   "0xb4bfb5f79bf6109ef70edb4c8c1b7c809155629b",
@@ -15,128 +15,7 @@
   "0x8144ee7760209c67a50eb26a7ac01c4d6f06e68c"
  ],
  "wallets_at": 1798232650,
- "positions": {
-  "0x83b00972aafcc3d06d45b1b823079f9a414da46e|ZRO": {
-   "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
-   "coin": "ZRO",
-   "dir": -1,
-   "qty": 85.88989267362774,
-   "entry": 0.6243226470000001,
-   "opened": 1798232650
-  },
-  "0x83b00972aafcc3d06d45b1b823079f9a414da46e|ONDO": {
-   "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
-   "coin": "ONDO",
-   "dir": -1,
-   "qty": 330.2950837525673,
-   "entry": 0.1579675955,
-   "opened": 1798232650
-  },
-  "0x83b00972aafcc3d06d45b1b823079f9a414da46e|HYPE": {
-   "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
-   "coin": "HYPE",
-   "dir": 1,
-   "qty": 2.0765869440365123,
-   "entry": 69.60937655,
-   "opened": 1798232650
-  },
-  "0x83b00972aafcc3d06d45b1b823079f9a414da46e|KAITO": {
-   "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
-   "coin": "KAITO",
-   "dir": -1,
-   "qty": 327.5074668569578,
-   "entry": 0.11208636400000001,
-   "opened": 1798232650
-  },
-  "0x83b00972aafcc3d06d45b1b823079f9a414da46e|ZEC": {
-   "wallet": "0x83b00972aafcc3d06d45b1b823079f9a414da46e",
-   "coin": "ZEC",
-   "dir": 1,
-   "qty": 0.08808952818685072,
-   "entry": 804.4862734999999,
-   "opened": 1798232650
-  },
-  "0xb4bfb5f79bf6109ef70edb4c8c1b7c809155629b|ZEC": {
-   "wallet": "0xb4bfb5f79bf6109ef70edb4c8c1b7c809155629b",
-   "coin": "ZEC",
-   "dir": 1,
-   "qty": 0.4449109910946422,
-   "entry": 804.4862734999999,
-   "opened": 1798232650
-  },
-  "0xe9c2df5b14c7f476e8a5895d5b0c6b015e87bf2e|BTC": {
-   "wallet": "0xe9c2df5b14c7f476e8a5895d5b0c6b015e87bf2e",
-   "coin": "BTC",
-   "dir": 1,
-   "qty": 0.0072456881353672896,
-   "entry": 49398.31505,
-   "opened": 1798232650
-  },
-  "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b|ENA": {
-   "wallet": "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b",
-   "coin": "ENA",
-   "dir": 1,
-   "qty": 98.78866385575154,
-   "entry": 0.12628965137647152,
-   "opened": 1798232650
-  },
-  "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c|ENA": {
-   "wallet": "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c",
-   "coin": "ENA",
-   "dir": 1,
-   "qty": 295.569743800877,
-   "entry": 0.12868880257124096,
-   "opened": 1798232650
-  },
-  "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c|HYPE": {
-   "wallet": "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c",
-   "coin": "HYPE",
-   "dir": 1,
-   "qty": 0.8607254642097695,
-   "entry": 69.57358263429263,
-   "opened": 1798232650
-  },
-  "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c|PUMP": {
-   "wallet": "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c",
-   "coin": "PUMP",
-   "dir": 1,
-   "qty": 14616.070829438053,
-   "entry": 0.003157025663746298,
-   "opened": 1798232650
-  },
-  "0xa189fea7d8be09e7a644d0e5ca19c548524894d7|ETH": {
-   "wallet": "0xa189fea7d8be09e7a644d0e5ca19c548524894d7",
-   "coin": "ETH",
-   "dir": 1,
-   "qty": 0.21800939628206562,
-   "entry": 1574.122095,
-   "opened": 1798232650
-  },
-  "0xa189fea7d8be09e7a644d0e5ca19c548524894d7|HYPE": {
-   "wallet": "0xa189fea7d8be09e7a644d0e5ca19c548524894d7",
-   "coin": "HYPE",
-   "dir": 1,
-   "qty": 0.21191653180680545,
-   "entry": 69.60937655,
-   "opened": 1798232650
-  },
-  "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b|MORPHO": {
-   "wallet": "0xaaf2d589c04f0ece523cea33675bfe234e5a0b0b",
-   "coin": "MORPHO",
-   "dir": 1,
-   "qty": 218.31963365665666,
-   "entry": 1.5542782002288809,
-   "opened": 1798247333
-  },
-  "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c|BTC": {
-   "wallet": "0xb2b7e6563c2eba9113979aa04ad1b77313701a8c",
-   "coin": "BTC",
-   "dir": -1,
-   "qty": 0.004122817250449064,
-   "entry": 48523.93845,
-   "opened": 1798427119
-  }
- },
- "last_save": 1798427119,
+ "positions": {},
+ "last_save": 1798456913,
  "started": 1797625941
 }
